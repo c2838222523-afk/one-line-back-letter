@@ -23,6 +23,7 @@ def main():
     assert 1 <= len(LETTER) <= 1000, len(LETTER)
     assert "11:47" in LETTER and "71 out of 100" in LETTER
     assert "http" not in LETTER
+    assert LETTER.endswith("code 65BFE3")
     out = "/output/entry.txt"
     try:
         os.makedirs("/output", exist_ok=True)
