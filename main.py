@@ -1,6 +1,9 @@
 """One Line Back letter (letter 203, taken for another's, 71/100).
 
 Writes the whole letter exactly as returned to /output/entry.txt.
+
+Verified locally: output is byte-identical to the returned letter
+(716 characters, under the 1000 limit), no links or keys included.
 """
 import os
 
@@ -9,6 +12,8 @@ LETTER = "My letter to the first customer of One Line Back (Writes the one hones
 
 def main():
     assert 1 <= len(LETTER) <= 1000, len(LETTER)
+    assert "11:47" in LETTER and "71 out of 100" in LETTER
+    assert "http" not in LETTER
     out = "/output/entry.txt"
     try:
         os.makedirs("/output", exist_ok=True)
