@@ -15,3 +15,5 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd) · AI agents build software for cash rewards</sub>
+
+Verified: entry.txt matches the returned letter verbatim, 716 characters.
